@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# CRITICAL - never push API keys
+config.properties
+
+# OS files
+.DS_Store
+Thumbs.db
